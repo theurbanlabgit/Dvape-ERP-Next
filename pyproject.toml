@@ -1,0 +1,17 @@
+[build-system]
+requires = ["flit_core>=3.4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "dvape_wholesale_sync"
+version = "0.1.0"
+description = "DVape Wholesale Sync - Wholesale price sync between ERPNext and WooCommerce"
+authors = [{name = "DVape", email = "dev@dvape.local"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31.0"]
+
+[tool.flit.module]
+name = "dvape_wholesale_sync"
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<=16.0.0"
